@@ -1,0 +1,17 @@
+{
+  "datasets": [
+    "SMAP",
+    "MSL"
+  ],
+  "public_source": "https://github.com/khundman/telemanom",
+  "iid_certified_subsampled_designs": 93,
+  "explicit_pairwise_independent_cluster_attacks": 81,
+  "attack_fraction": 0.8709677419354839,
+  "four_wise_certificates": 34,
+  "r2_attack_and_r4_certificate": 27,
+  "unresolved_after_pairwise_attack_search": 12,
+  "interpretation": "An explicit attack is a valid counterexample. Failure to find an attack is unresolved and is never reported as certification.",
+  "designs": "m in {30, 40, 50} windows per channel x 10 stratified seeds x 2 scores x 2 spacecraft = 120 designs",
+  "exact_design_certificates": "certs/nasa_designs.json: for every (channels, m), the exact independence gate, the exact order-4 gate, and an exact pairwise cluster law at every overturned count; checked by code/verify.py",
+  "per_design_results": "applications/nasa/repetition_details.csv (120 designs); every status is checked against certs/nasa_designs.json"
+}

@@ -1,0 +1,7 @@
+setting,model,clusters,cluster_size,dependence_parameter,replications,lower_null_error,upper_null_error,maximum_null_error,target_retention
+beta_k002_g20_m50,beta,20,50,0.02,4000,0.0,0.0,0.0,0.0
+beta_k002_g50_m50,beta,50,50,0.02,4000,0.0,0.0,0.0,0.0
+beta_k010_g50_m50,beta,50,50,0.1,4000,0.0,0.0,0.0,0.0
+beta_k002_g150_m50,beta,150,50,0.02,4000,0.0,0.0,0.0,0.0
+ar1_rho09_g42_m30,ar1,42,30,0.9,4000,0.0,0.0,0.0,0.0
+ar1_rho09_g150_m30,ar1,150,30,0.9,4000,0.0,0.0,0.0,0.0

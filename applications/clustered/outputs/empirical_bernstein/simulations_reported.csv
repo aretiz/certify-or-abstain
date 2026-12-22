@@ -1,0 +1,7 @@
+setting,clusters,cluster_size,replications,lower_null_error,upper_null_error,target_retention,zero_is_exact
+beta_k002_g20_m50,20,50,4000,0.0,0.0,0.0,true
+beta_k002_g50_m50,50,50,4000,0.0,0.0,0.0,true
+beta_k010_g50_m50,50,50,4000,0.0,0.0,0.0,true
+beta_k002_g150_m50,150,50,4000,0.0,0.0,0.0,true
+ar1_rho09_g42_m30,42,30,4000,0.0,0.0,0.0,true
+ar1_rho09_g150_m30,150,30,4000,0.0,0.0,0.0,true

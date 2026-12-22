@@ -1,0 +1,64 @@
+{
+  "study": "Repeated GSM8K generations",
+  "model_label": "Qwen2.5-32B-Instruct",
+  "public_checkpoint": "Qwen/Qwen2.5-32B-Instruct",
+  "checkpoint_revision": null,
+  "checkpoint_revision_note": "The original run did not pin a repository commit; this is a disclosed reproducibility limitation.",
+  "generation_configuration": {
+    "temperature": 0.7,
+    "max_output_tokens": 128,
+    "replicates": 50,
+    "base_seed": 20260920,
+    "scorer": "numeric"
+  },
+  "prompts": 180,
+  "prompt_selection": {
+    "split": "test",
+    "shuffle_seed": 20260920,
+    "start": 20,
+    "stop_exclusive": 200
+  },
+  "generations_per_prompt": 50,
+  "total_generations": 9000,
+  "failures": 436,
+  "failure_rate": 0.04844444444444444,
+  "status_ok_rows": 9000,
+  "blank_extractions": 18,
+  "empirical_pairwise_correlation": 0.67986671891524,
+  "design_effect": 34.313469226846756,
+  "effective_n_diagnostic": 262.2876731146271,
+  "primary_contract": {
+    "target": 0.05,
+    "lower": 0.025,
+    "upper": 0.075,
+    "alpha": 0.01
+  },
+  "count_decisions": {
+    "independent": {
+      "gate": [
+        261,
+        617
+      ],
+      "certified": true
+    },
+    "four_wise": {
+      "gate": [
+        281,
+        581
+      ],
+      "certified": true,
+      "note": "Exact order-4 gate (robust p-values 0.0107 at 280 and 0.0099 at 281, lower null; 0.0097 at 581 and 0.0101 at 582, upper null). An earlier release reported the conservative gate [333, 581] from a looser bound."
+    },
+    "pairwise": {
+      "gate": [
+        373,
+        426
+      ],
+      "certified": false
+    }
+  },
+  "design_aware_decision": "ABSTAIN",
+  "design_aware_reason": "The 9000 generations arise from only 180 prompts. Every order r >= 2 implies zero within-prompt correlation, which the data contradict (0.680). With one prespecified generation per prompt the exact TOST gate for 180 units is empty (c1 = 11 > c2 = 5), so the audit abstains whatever the data (Proposition 2).",
+  "raw_generations_sha256": "6b6b67db5138c201ef6dd8e78220cee99f03b6d7b15929217a009362d9cf75b1",
+  "raw_generations_included": false
+}

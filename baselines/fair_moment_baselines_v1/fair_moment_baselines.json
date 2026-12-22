@@ -1,0 +1,28 @@
+[
+ {
+  "bound": "Cantelli",
+  "order": 2,
+  "first_N": 12224,
+  "gate": [
+   478,
+   627
+  ],
+  "retention": 0.7516928219051533,
+  "lower_boundary_bound": "7449/750493",
+  "upper_boundary_bound": "7067/706934",
+  "retention_at_N_minus_1": 0.7391563066921326
+ },
+ {
+  "bound": "fourth-moment Markov",
+  "order": 4,
+  "first_N": 2443,
+  "gate": [
+   94,
+   129
+  ],
+  "retention": 0.7518930384254496,
+  "lower_boundary_bound": "9121089523/1002817363707",
+  "upper_boundary_bound": "73619221123/7377631400907",
+  "retention_at_N_minus_1": 0.7238463283648384
+ }
+]

@@ -1,0 +1,7 @@
+dataset,cluster_size,designs,r2_attacks,r4_certificates,r2_attack_and_r4_certificate
+MSL,30,7,7,0,0
+MSL,40,16,16,0,0
+MSL,50,17,17,4,4
+SMAP,30,18,16,7,7
+SMAP,40,17,12,11,9
+SMAP,50,18,13,12,7

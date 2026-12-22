@@ -1,0 +1,90 @@
+{
+ "alpha": 0.01,
+ "replications": 4000,
+ "seed": 20260926,
+ "bet_cap": 0.5,
+ "results": [
+  {
+   "model": "beta-binomial",
+   "parameter": 0.02,
+   "clusters": 20,
+   "cluster_size": 50,
+   "error_at_U": 0.0,
+   "error_at_L": 0.0,
+   "retention_at_p0": 0.0
+  },
+  {
+   "model": "beta-binomial",
+   "parameter": 0.02,
+   "clusters": 50,
+   "cluster_size": 50,
+   "error_at_U": 0.0,
+   "error_at_L": 0.0,
+   "retention_at_p0": 0.0
+  },
+  {
+   "model": "beta-binomial",
+   "parameter": 0.1,
+   "clusters": 50,
+   "cluster_size": 50,
+   "error_at_U": 0.0,
+   "error_at_L": 0.0,
+   "retention_at_p0": 0.0
+  },
+  {
+   "model": "beta-binomial",
+   "parameter": 0.02,
+   "clusters": 150,
+   "cluster_size": 50,
+   "error_at_U": 0.0,
+   "error_at_L": 0.0,
+   "retention_at_p0": 0.0
+  },
+  {
+   "model": "AR(1)",
+   "parameter": 0.9,
+   "clusters": 42,
+   "cluster_size": 30,
+   "error_at_U": 0.0,
+   "error_at_L": 0.0,
+   "retention_at_p0": 0.0
+  },
+  {
+   "model": "AR(1)",
+   "parameter": 0.9,
+   "clusters": 150,
+   "cluster_size": 30,
+   "error_at_U": 0.0,
+   "error_at_L": 0.0,
+   "retention_at_p0": 0.0
+  },
+  {
+   "model": "beta-binomial",
+   "parameter": 0.02,
+   "clusters": 300,
+   "cluster_size": 50,
+   "retention_at_p0": 0.0495
+  },
+  {
+   "model": "beta-binomial",
+   "parameter": 0.02,
+   "clusters": 400,
+   "cluster_size": 50,
+   "retention_at_p0": 0.9155
+  },
+  {
+   "model": "beta-binomial",
+   "parameter": 0.02,
+   "clusters": 500,
+   "cluster_size": 50,
+   "retention_at_p0": 1.0
+  },
+  {
+   "model": "beta-binomial",
+   "parameter": 0.02,
+   "clusters": 600,
+   "cluster_size": 50,
+   "retention_at_p0": 1.0
+  }
+ ]
+}

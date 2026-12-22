@@ -1,0 +1,5 @@
+case,channels,windows_per_channel,total,observed,rate,iid_decision,r4_decision,r2_decision,r2_attack_tail,r4_validated_upper_bound
+msl_abs_ar_innovation,22,30,660,31,0.04696969696969697,CERTIFY,ABSTAIN,ABSTAIN,0.034395,0.043215
+msl_rolling_max_8,22,30,660,34,0.051515151515151514,ABSTAIN,ABSTAIN,ABSTAIN,0.025407,0.060331
+smap_abs_ar_innovation,42,30,1260,54,0.04285714285714286,CERTIFY,CERTIFY,ABSTAIN,0.028346,0.007811
+smap_rolling_max_8,42,30,1260,53,0.042063492063492064,CERTIFY,CERTIFY,ABSTAIN,0.030501,0.009376

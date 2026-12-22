@@ -1,0 +1,38 @@
+{
+  "dataset": "PTB-XL 1.0.3",
+  "public_source": "https://physionet.org/content/ptb-xl/1.0.3/",
+  "patient_disjoint_folds": {
+    "fit": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "threshold": [
+      9
+    ],
+    "evaluation": [
+      10
+    ]
+  },
+  "heldout_patients": 1877,
+  "windows_per_record": 10,
+  "window_auc": 0.84,
+  "patient_auc": 0.87,
+  "iid_certified_positions": 10,
+  "four_wise_certified_positions": [
+    0,
+    3,
+    9
+  ],
+  "pairwise_certified_positions": [],
+  "prespecified_position": 4,
+  "prespecified_decision_four_wise": "ABSTAIN",
+  "prespecified_design_aware_decision": "CERTIFY",
+  "prespecified_robustness_order": 6,
+  "note": "Outcomes at one position come from distinct patients, so patient-level independence is the design-aware assumption and position 4 certifies (exact TOST gate 64-114). Its robustness order is 6: upper-null robust p-value 0.0127 at order 4, 0.0125 at order 5 and 0.0036 at order 6 (certs/applications_pvalues.json). Columns r4_lower_bound and r4_upper_bound of position_results.csv are the lower-null and upper-null robust p-values at order 4."
+}

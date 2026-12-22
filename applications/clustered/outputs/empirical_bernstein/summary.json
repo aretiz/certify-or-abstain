@@ -1,0 +1,163 @@
+{
+  "method": "Maurer-Pontil empirical Bernstein on cluster rates",
+  "contract": {
+    "lower": 0.025,
+    "upper": 0.075,
+    "target": 0.05,
+    "alpha_per_one_sided_test": 0.01
+  },
+  "applications": [
+    {
+      "case": "ptbxl_pooled_10_positions_secondary",
+      "source": "ptbxl_patient_counts.csv",
+      "clusters": 1877,
+      "failures": 1011,
+      "total": 18770,
+      "estimate": 0.053862546616941925,
+      "mean_cluster_rate": 0.053862546616941925,
+      "sample_variance_cluster_rate": 0.009746533335302331,
+      "lower": 0.03985476868533054,
+      "upper": 0.06787032454855331,
+      "certified": true
+    },
+    {
+      "case": "qwen32b_gsm8k",
+      "source": "qwen_prompt_counts.csv",
+      "clusters": 180,
+      "failures": 436,
+      "total": 9000,
+      "estimate": 0.04844444444444444,
+      "mean_cluster_rate": 0.048444444444444436,
+      "sample_variance_cluster_rate": 0.031812091868404724,
+      "lower": 0.0,
+      "upper": 0.1607857082604555,
+      "certified": false
+    },
+    {
+      "case": "smap_abs_m30",
+      "source": "smap__abs_ar_innovation__m30.csv",
+      "clusters": 42,
+      "failures": 54,
+      "total": 1260,
+      "estimate": 0.04285714285714286,
+      "mean_cluster_rate": 0.042857142857142864,
+      "sample_variance_cluster_rate": 0.003646922183507549,
+      "lower": 0.0,
+      "upper": 0.3747209037851282,
+      "certified": false
+    },
+    {
+      "case": "smap_rolling_m30",
+      "source": "smap__rolling_max_8__m30.csv",
+      "clusters": 42,
+      "failures": 53,
+      "total": 1260,
+      "estimate": 0.04206349206349207,
+      "mean_cluster_rate": 0.04206349206349207,
+      "sample_variance_cluster_rate": 0.0035262614530907213,
+      "lower": 0.0,
+      "upper": 0.37342123066775623,
+      "certified": false
+    },
+    {
+      "case": "msl_abs_m30",
+      "source": "msl__abs_ar_innovation__m30.csv",
+      "clusters": 22,
+      "failures": 31,
+      "total": 660,
+      "estimate": 0.04696969696969697,
+      "mean_cluster_rate": 0.046969696969696974,
+      "sample_variance_cluster_rate": 0.0029268879268879266,
+      "lower": 0.0,
+      "upper": 0.6732186651244547,
+      "certified": false
+    },
+    {
+      "case": "msl_rolling_m30",
+      "source": "msl__rolling_max_8__m30.csv",
+      "clusters": 22,
+      "failures": 34,
+      "total": 660,
+      "estimate": 0.051515151515151514,
+      "mean_cluster_rate": 0.05151515151515152,
+      "sample_variance_cluster_rate": 0.006637806637806639,
+      "lower": 0.0,
+      "upper": 0.69676087444494,
+      "certified": false
+    }
+  ],
+  "simulations": [
+    {
+      "setting": "beta_k002_g20_m50",
+      "model": "beta",
+      "clusters": 20,
+      "cluster_size": 50,
+      "dependence_parameter": 0.02,
+      "replications": 4000,
+      "lower_null_error": 0.0,
+      "upper_null_error": 0.0,
+      "maximum_null_error": 0.0,
+      "target_retention": 0.0
+    },
+    {
+      "setting": "beta_k002_g50_m50",
+      "model": "beta",
+      "clusters": 50,
+      "cluster_size": 50,
+      "dependence_parameter": 0.02,
+      "replications": 4000,
+      "lower_null_error": 0.0,
+      "upper_null_error": 0.0,
+      "maximum_null_error": 0.0,
+      "target_retention": 0.0
+    },
+    {
+      "setting": "beta_k010_g50_m50",
+      "model": "beta",
+      "clusters": 50,
+      "cluster_size": 50,
+      "dependence_parameter": 0.1,
+      "replications": 4000,
+      "lower_null_error": 0.0,
+      "upper_null_error": 0.0,
+      "maximum_null_error": 0.0,
+      "target_retention": 0.0
+    },
+    {
+      "setting": "beta_k002_g150_m50",
+      "model": "beta",
+      "clusters": 150,
+      "cluster_size": 50,
+      "dependence_parameter": 0.02,
+      "replications": 4000,
+      "lower_null_error": 0.0,
+      "upper_null_error": 0.0,
+      "maximum_null_error": 0.0,
+      "target_retention": 0.0
+    },
+    {
+      "setting": "ar1_rho09_g42_m30",
+      "model": "ar1",
+      "clusters": 42,
+      "cluster_size": 30,
+      "dependence_parameter": 0.9,
+      "replications": 4000,
+      "lower_null_error": 0.0,
+      "upper_null_error": 0.0,
+      "maximum_null_error": 0.0,
+      "target_retention": 0.0
+    },
+    {
+      "setting": "ar1_rho09_g150_m30",
+      "model": "ar1",
+      "clusters": 150,
+      "cluster_size": 30,
+      "dependence_parameter": 0.9,
+      "replications": 4000,
+      "lower_null_error": 0.0,
+      "upper_null_error": 0.0,
+      "maximum_null_error": 0.0,
+      "target_retention": 0.0
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "clusters": 180,
+ "cluster_size": 50,
+ "kappa": 0.68,
+ "gate": [
+  454,
+  360
+ ],
+ "gate_nonempty": false,
+ "max_retention_any_count_rule": 0.06117738277047029,
+ "one_sided_gate": [
+  0,
+  360
+ ],
+ "one_sided_retention": 0.23787449944206523
+}

@@ -1,0 +1,120 @@
+{
+ "11927": {
+  "milp": {
+   "retention": 0.7523546183067503,
+   "status": 0,
+   "accept": [
+    [
+     483,
+     612
+    ]
+   ],
+   "seconds": 12.2
+  },
+  "L": {
+   "lp_size": 0.0052596530831261964,
+   "exact_size": 0.00525965308313222,
+   "exceeds_alpha": false,
+   "support": [
+    0,
+    297,
+    298,
+    483
+   ],
+   "mass_of_accepted_support": {
+    "483": 0.00525965308313222
+   },
+   "counts_every_valid_rule_must_reject": []
+  },
+  "U": {
+   "lp_size": 0.010005326385490608,
+   "exact_size": 0.010005326385492662,
+   "exceeds_alpha": true,
+   "support": [
+    612,
+    897,
+    898,
+    11927
+   ],
+   "mass_of_accepted_support": {
+    "612": 0.010005326385492662
+   },
+   "counts_every_valid_rule_must_reject": [
+    612
+   ]
+  },
+  "refit": {
+   "forced_zero": [
+    612
+   ],
+   "retention": 0.7389946782537307,
+   "status": 0,
+   "accept": [
+    [
+     483,
+     611
+    ]
+   ],
+   "seconds": 19.9
+  }
+ },
+ "11928": {
+  "milp": {
+   "retention": 0.7516866254615443,
+   "status": 0,
+   "accept": [
+    [
+     483,
+     612
+    ]
+   ],
+   "seconds": 15.9
+  },
+  "L": {
+   "lp_size": 0.005262022857318205,
+   "exact_size": 0.005262022857359463,
+   "exceeds_alpha": false,
+   "support": [
+    0,
+    297,
+    298,
+    483
+   ],
+   "mass_of_accepted_support": {
+    "483": 0.005262022857359463
+   },
+   "counts_every_valid_rule_must_reject": []
+  },
+  "U": {
+   "lp_size": 0.01000070553331273,
+   "exact_size": 0.010000705533304113,
+   "exceeds_alpha": true,
+   "support": [
+    612,
+    897,
+    898,
+    11928
+   ],
+   "mass_of_accepted_support": {
+    "612": 0.010000705533304113
+   },
+   "counts_every_valid_rule_must_reject": [
+    612
+   ]
+  },
+  "refit": {
+   "forced_zero": [
+    612
+   ],
+   "retention": 0.7383082676756838,
+   "status": 0,
+   "accept": [
+    [
+     483,
+     611
+    ]
+   ],
+   "seconds": 19.3
+  }
+ }
+}

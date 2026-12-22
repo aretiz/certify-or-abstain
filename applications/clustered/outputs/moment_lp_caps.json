@@ -1,0 +1,65 @@
+{
+ "grid": [
+  0.0,
+  0.0001,
+  0.0005,
+  0.001,
+  0.0025,
+  0.005,
+  0.01,
+  0.015,
+  0.02,
+  0.025,
+  0.03,
+  0.05,
+  0.1,
+  0.2,
+  0.5,
+  0.68,
+  1.0
+ ],
+ "results": [
+  {
+   "case": "ptbxl_pooled_10_positions_secondary",
+   "clusters": 1877,
+   "cluster_size": 10,
+   "observed": 1011,
+   "largest_certified_grid_kappa": 0.02
+  },
+  {
+   "case": "qwen32b_gsm8k",
+   "clusters": 180,
+   "cluster_size": 50,
+   "observed": 436,
+   "largest_certified_grid_kappa": null
+  },
+  {
+   "case": "smap_abs_m30",
+   "clusters": 42,
+   "cluster_size": 30,
+   "observed": 54,
+   "largest_certified_grid_kappa": null
+  },
+  {
+   "case": "smap_rolling_m30",
+   "clusters": 42,
+   "cluster_size": 30,
+   "observed": 53,
+   "largest_certified_grid_kappa": null
+  },
+  {
+   "case": "msl_abs_m30",
+   "clusters": 22,
+   "cluster_size": 30,
+   "observed": 31,
+   "largest_certified_grid_kappa": null
+  },
+  {
+   "case": "msl_rolling_m30",
+   "clusters": 22,
+   "cluster_size": 30,
+   "observed": 34,
+   "largest_certified_grid_kappa": null
+  }
+ ]
+}

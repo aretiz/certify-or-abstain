@@ -1,0 +1,202 @@
+{
+  "results": [
+    {
+      "case": "msl__abs_ar_innovation__m30",
+      "source": "msl__abs_ar_innovation__m30.csv",
+      "clusters": 22,
+      "cluster_size": 30,
+      "failures": 31,
+      "total": 660,
+      "rate": 0.04696969696969697,
+      "empirical_average_pairwise_correlation": 0.03008288665554909,
+      "cluster_tost": {
+        "estimate": 0.046969696969696974,
+        "cluster_standard_error": 0.011534312303431339,
+        "lower_p": 0.035302019952465374,
+        "upper_p": 0.012071761441468376,
+        "p_value": 0.035302019952465374,
+        "confidence_interval_98": [
+          0.017930358482522606,
+          0.07600903545687135
+        ],
+        "certified": false,
+        "warning": "Asymptotic cluster-t comparison, not a finite-sample guarantee."
+      },
+      "cluster_bootstrap": {
+        "draws": 50000,
+        "seed": 20260925,
+        "percentile_interval_98": [
+          0.022727272727272728,
+          0.07424242424242425
+        ],
+        "certified": false,
+        "warning": "Descriptive cluster bootstrap comparator, not an exact test."
+      }
+    },
+    {
+      "case": "msl__rolling_max_8__m30",
+      "source": "msl__rolling_max_8__m30.csv",
+      "clusters": 22,
+      "cluster_size": 30,
+      "failures": 34,
+      "total": 660,
+      "rate": 0.051515151515151514,
+      "empirical_average_pairwise_correlation": 0.09966366187325433,
+      "cluster_tost": {
+        "estimate": 0.05151515151515152,
+        "cluster_standard_error": 0.017370045582457905,
+        "lower_p": 0.07090506340233223,
+        "upper_p": 0.09537409480509099,
+        "p_value": 0.09537409480509099,
+        "confidence_interval_98": [
+          0.007783490715869645,
+          0.0952468123144334
+        ],
+        "certified": false,
+        "warning": "Asymptotic cluster-t comparison, not a finite-sample guarantee."
+      },
+      "cluster_bootstrap": {
+        "draws": 50000,
+        "seed": 20260926,
+        "percentile_interval_98": [
+          0.018181818181818184,
+          0.09545454545454547
+        ],
+        "certified": false,
+        "warning": "Descriptive cluster bootstrap comparator, not an exact test."
+      }
+    },
+    {
+      "case": "smap__abs_ar_innovation__m30",
+      "source": "smap__abs_ar_innovation__m30.csv",
+      "clusters": 42,
+      "cluster_size": 30,
+      "failures": 54,
+      "total": 1260,
+      "rate": 0.04285714285714286,
+      "empirical_average_pairwise_correlation": 0.055298221535998164,
+      "cluster_tost": {
+        "estimate": 0.042857142857142864,
+        "cluster_standard_error": 0.009318341084104162,
+        "lower_p": 0.03115531535930902,
+        "upper_p": 0.000656914007584485,
+        "p_value": 0.03115531535930902,
+        "confidence_interval_98": [
+          0.02029927488279152,
+          0.0654150108314942
+        ],
+        "certified": false,
+        "warning": "Asymptotic cluster-t comparison, not a finite-sample guarantee."
+      },
+      "cluster_bootstrap": {
+        "draws": 50000,
+        "seed": 20260927,
+        "percentile_interval_98": [
+          0.023809523809523808,
+          0.06666666666666665
+        ],
+        "certified": false,
+        "warning": "Descriptive cluster bootstrap comparator, not an exact test."
+      }
+    },
+    {
+      "case": "smap__rolling_max_8__m30",
+      "source": "smap__rolling_max_8__m30.csv",
+      "clusters": 42,
+      "cluster_size": 30,
+      "failures": 53,
+      "total": 1260,
+      "rate": 0.04206349206349207,
+      "empirical_average_pairwise_correlation": 0.05389241569051491,
+      "cluster_tost": {
+        "estimate": 0.04206349206349207,
+        "cluster_standard_error": 0.009162892885217504,
+        "lower_p": 0.03487332117054393,
+        "upper_p": 0.0004319365223409897,
+        "p_value": 0.03487332117054393,
+        "confidence_interval_98": [
+          0.01988193355406444,
+          0.0642450505729197
+        ],
+        "certified": false,
+        "warning": "Asymptotic cluster-t comparison, not a finite-sample guarantee."
+      },
+      "cluster_bootstrap": {
+        "draws": 50000,
+        "seed": 20260928,
+        "percentile_interval_98": [
+          0.023015873015873014,
+          0.06507936507936508
+        ],
+        "certified": false,
+        "warning": "Descriptive cluster bootstrap comparator, not an exact test."
+      }
+    },
+    {
+      "case": "ptbxl_pooled_10_positions_secondary",
+      "source": "ptbxl_patient_counts.csv",
+      "clusters": 1877,
+      "cluster_size": 10,
+      "failures": 1011,
+      "total": 18770,
+      "rate": 0.053862546616941925,
+      "empirical_average_pairwise_correlation": 0.1012793984714604,
+      "cluster_tost": {
+        "estimate": 0.053862546616941925,
+        "cluster_standard_error": 0.002278730419703155,
+        "lower_p": 1.219964704500523e-35,
+        "upper_p": 2.344081466644103e-20,
+        "p_value": 2.344081466644103e-20,
+        "confidence_interval_98": [
+          0.048556893630308504,
+          0.05916819960357535
+        ],
+        "certified": true,
+        "warning": "Asymptotic cluster-t comparison, not a finite-sample guarantee."
+      },
+      "cluster_bootstrap": {
+        "draws": 50000,
+        "seed": 20260929,
+        "percentile_interval_98": [
+          0.048641449120937666,
+          0.059350026638252534
+        ],
+        "certified": true,
+        "warning": "Descriptive cluster bootstrap comparator, not an exact test."
+      }
+    },
+    {
+      "case": "qwen32b_gsm8k",
+      "source": "qwen_prompt_counts.csv",
+      "clusters": 180,
+      "cluster_size": 50,
+      "failures": 436,
+      "total": 9000,
+      "rate": 0.04844444444444444,
+      "empirical_average_pairwise_correlation": 0.67986671891524,
+      "cluster_tost": {
+        "estimate": 0.048444444444444436,
+        "cluster_standard_error": 0.013294128166726827,
+        "lower_p": 0.03975957793528614,
+        "upper_p": 0.023640565266422466,
+        "p_value": 0.03975957793528614,
+        "confidence_interval_98": [
+          0.017238334681663497,
+          0.07965055420722537
+        ],
+        "certified": false,
+        "warning": "Asymptotic cluster-t comparison, not a finite-sample guarantee."
+      },
+      "cluster_bootstrap": {
+        "draws": 50000,
+        "seed": 20260930,
+        "percentile_interval_98": [
+          0.021,
+          0.08233333333333334
+        ],
+        "certified": false,
+        "warning": "Descriptive cluster bootstrap comparator, not an exact test."
+      }
+    }
+  ]
+}

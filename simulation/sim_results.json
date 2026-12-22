@@ -1,0 +1,212 @@
+{
+ "replications": 4000,
+ "bootstrap": 400,
+ "seed": 20260925,
+ "alpha": 0.01,
+ "results": [
+  {
+   "model": "beta-binomial",
+   "parameter": 0.02,
+   "clusters": 20,
+   "cluster_size": 50,
+   "cap": 0.02,
+   "at_U": {
+    "iid TOST": 0.033,
+    "cluster-t TOST": 0.01425,
+    "design-effect TOST": 0.0135,
+    "cluster bootstrap": 0.025,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   },
+   "at_L": {
+    "iid TOST": 0.04475,
+    "cluster-t TOST": 0.002,
+    "design-effect TOST": 0.0045,
+    "cluster bootstrap": 0.00525,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   },
+   "at_p0": {
+    "iid TOST": 0.63725,
+    "cluster-t TOST": 0.18225,
+    "design-effect TOST": 0.27225,
+    "cluster bootstrap": 0.3435,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   }
+  },
+  {
+   "model": "beta-binomial",
+   "parameter": 0.02,
+   "clusters": 50,
+   "cluster_size": 50,
+   "cap": 0.02,
+   "at_U": {
+    "iid TOST": 0.05175,
+    "cluster-t TOST": 0.018,
+    "design-effect TOST": 0.0125,
+    "cluster bootstrap": 0.02425,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   },
+   "at_L": {
+    "iid TOST": 0.0465,
+    "cluster-t TOST": 0.00275,
+    "design-effect TOST": 0.0075,
+    "cluster bootstrap": 0.0075,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   },
+   "at_p0": {
+    "iid TOST": 0.9795,
+    "cluster-t TOST": 0.9015,
+    "design-effect TOST": 0.88,
+    "cluster bootstrap": 0.911,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   }
+  },
+  {
+   "model": "beta-binomial",
+   "parameter": 0.1,
+   "clusters": 50,
+   "cluster_size": 50,
+   "cap": 0.1,
+   "at_U": {
+    "iid TOST": 0.185,
+    "cluster-t TOST": 0.0315,
+    "design-effect TOST": 0.01775,
+    "cluster bootstrap": 0.034,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   },
+   "at_L": {
+    "iid TOST": 0.16825,
+    "cluster-t TOST": 0.0005,
+    "design-effect TOST": 0.00125,
+    "cluster bootstrap": 0.0035,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   },
+   "at_p0": {
+    "iid TOST": 0.843,
+    "cluster-t TOST": 0.11675,
+    "design-effect TOST": 0.1525,
+    "cluster bootstrap": 0.24625,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   }
+  },
+  {
+   "model": "beta-binomial",
+   "parameter": 0.02,
+   "clusters": 150,
+   "cluster_size": 50,
+   "cap": 0.02,
+   "at_U": {
+    "iid TOST": 0.04375,
+    "cluster-t TOST": 0.01225,
+    "design-effect TOST": 0.00925,
+    "cluster bootstrap": 0.01425,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   },
+   "at_L": {
+    "iid TOST": 0.04025,
+    "cluster-t TOST": 0.00275,
+    "design-effect TOST": 0.00475,
+    "cluster bootstrap": 0.0075,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   },
+   "at_p0": {
+    "iid TOST": 1.0,
+    "cluster-t TOST": 1.0,
+    "design-effect TOST": 1.0,
+    "cluster bootstrap": 1.0,
+    "Bernstein, true cap": 0.741,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   }
+  },
+  {
+   "model": "AR(1)",
+   "parameter": 0.9,
+   "clusters": 42,
+   "cluster_size": 30,
+   "cap": 0.2167,
+   "at_U": {
+    "iid TOST": 0.17725,
+    "cluster-t TOST": 0.0,
+    "design-effect TOST": 0.0,
+    "cluster bootstrap": 0.0005,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   },
+   "at_L": {
+    "iid TOST": 0.1415,
+    "cluster-t TOST": 0.0,
+    "design-effect TOST": 0.0,
+    "cluster bootstrap": 0.0,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   },
+   "at_p0": {
+    "iid TOST": 0.502,
+    "cluster-t TOST": 0.0,
+    "design-effect TOST": 0.0,
+    "cluster bootstrap": 0.0025,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   }
+  },
+  {
+   "model": "AR(1)",
+   "parameter": 0.9,
+   "clusters": 150,
+   "cluster_size": 30,
+   "cap": 0.2167,
+   "at_U": {
+    "iid TOST": 0.19275,
+    "cluster-t TOST": 0.02625,
+    "design-effect TOST": 0.01425,
+    "cluster bootstrap": 0.02525,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   },
+   "at_L": {
+    "iid TOST": 0.16175,
+    "cluster-t TOST": 0.003,
+    "design-effect TOST": 0.00875,
+    "cluster bootstrap": 0.00925,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   },
+   "at_p0": {
+    "iid TOST": 0.958,
+    "cluster-t TOST": 0.49225,
+    "design-effect TOST": 0.473,
+    "cluster bootstrap": 0.56175,
+    "Bernstein, true cap": 0.0,
+    "Bernstein, cap 1": 0.0,
+    "one unit per cluster": 0.0
+   }
+  }
+ ]
+}

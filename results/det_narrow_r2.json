@@ -1,0 +1,1 @@
+{"contract": "narrow", "r": 2, "Nstar_rand": 12002, "N_det": 17977, "gate": [767, 918], "retention": 0.7502425625471933, "scan_start": 17876, "exhaustive": false, "best_interval_at_Ndet": [0.7502425625471933, [767, 918]], "best_interval_at_Ndet_minus1": [0.7398808424242226, [767, 917]], "secs": 220.6310157775879}
