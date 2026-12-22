@@ -2,7 +2,7 @@
 
 **ICLR 2027**
 
-[Michaela Areti Zervou](https://github.com/aretiz), Grigorios Tsagkatakis, Panagiotis Tsakalides
+Michaela Areti Zervou, Grigorios Tsagkatakis, Panagiotis Tsakalides
 
 Foundation for Research and Technology-Hellas (FORTH) · University of Crete
 
